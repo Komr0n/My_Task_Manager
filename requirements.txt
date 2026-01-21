@@ -1,0 +1,10 @@
+# Task Reminder Application
+# Зависимости для работы программы
+
+# Для системного трея
+pystray>=0.19.5
+Pillow>=10.0.0
+
+# Для работы с реестром Windows (входит в стандартную поставку Python на Windows)
+# winreg - встроенный модуль Python для Windows
+

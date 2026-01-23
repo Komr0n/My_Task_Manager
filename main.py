@@ -298,7 +298,7 @@ class TaskReminderApp:
                 'scheduled_time': task_time.isoformat(),
                 'repeat': repeat,
                 'completed': False,
-                'completed_time': completed_str if completed_str else 'Не выполнено',
+                'completed_time': None,
                 'created_at': datetime.now().isoformat(),
                 'history': [],
                 'notification_shown': False,
@@ -379,7 +379,7 @@ class TaskReminderApp:
                     history_items.append({
                         'task': task['name'],
                         'scheduled_time': scheduled_str,
-                        'completed_time': completed_str if completed_str else 'Не выполнено',
+                        'completed_time': None,
                         'status': 'Выполнено' if hist_item.get('completed') else 'Пропущено'
                     })
 
@@ -488,7 +488,7 @@ class TaskReminderApp:
 
         task['history'].append({
             'scheduled_time': task['scheduled_time'],
-            'completed_time': completed_str if completed_str else 'Не выполнено',
+            'completed_time': None,
             'completed': True
         })
 
@@ -775,7 +775,7 @@ class TaskReminderApp:
 
                 task['history'].append({
                     'scheduled_time': task['scheduled_time'],
-                    'completed_time': completed_str if completed_str else 'Не выполнено',
+                    'completed_time': None,
                     'completed': True
                 })
 
@@ -805,7 +805,7 @@ class TaskReminderApp:
 
         task['history'].append({
             'scheduled_time': task['scheduled_time'],
-            'completed_time': completed_str if completed_str else 'Не выполнено',
+            'completed_time': None,
             'completed': False
         })
 
